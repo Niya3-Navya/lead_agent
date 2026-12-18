@@ -9,7 +9,7 @@
 
 Lead Search Agent is an open-source platform for research-driven B2B prospecting. It combines deterministic qualification, public-web evidence, local AI orchestration, and a human approval workflow in one deployable application.
 
-**Repository:** [github.com/kandarpa02/lead_agent](https://github.com/kandarpa02/lead_agent)
+
 
 ## Contents
 
