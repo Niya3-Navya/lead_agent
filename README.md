@@ -88,7 +88,7 @@ The documented path uses Docker for the application and database. A local Python
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kandarpa02/lead_agent.git
+git clone https://github.com/Niya3-Navya/lead_agent.git
 cd lead_agent
 ```
 
